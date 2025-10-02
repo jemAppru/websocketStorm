@@ -1,6 +1,3 @@
-# Node.js Websocket Test
-
-A tiny demo using the [einaros/ws](http://einaros.github.io/ws/) WebSockets implementation.
 
 # Running Locally
 
@@ -16,3 +13,4 @@ heroku create
 git push heroku master
 heroku open
 ```
+
